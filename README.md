@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+hello my name is bella, i am so beautifull. ea
 <!--
 **bella-beautifull06/bella-beautifull06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
